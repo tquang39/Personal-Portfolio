@@ -2,7 +2,7 @@
 
 A high-performance, modern personal portfolio website built for **Luong Quang Tung**, highlighting expertise in Java backend engineering, relational database architecture, and applied mathematical optimization.
 
-🎯 **Live Demo:** [https://tquang39.github.io/Personal-Porfolio/](https://tquang39.github.io/Personal-Porfolio/)
+🎯 **Live Demo:** [https://tquang39.github.io/Personal-Portfolio/](https://tquang39.github.io/Personal-Portfolio/)
 
 ---
 
@@ -72,8 +72,8 @@ To run or modify this project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/tquang39/Personal-Porfolio.git
-   cd Personal-Porfolio
+   git clone https://github.com/tquang39/Personal-Portfolio.git
+   cd Personal-Portfolio
    ```
 
 2. **Run locally:**
